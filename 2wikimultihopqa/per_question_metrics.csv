@@ -1,0 +1,201 @@
+question_idx,question,type,n_golden,n_context,n_evidences,gtkr,gssc,info_concentration,golden_max_reuse,golden_mean_reuse
+0,Where was the wife of Francis I Rákóczi born?,compositional,2,10,2,1.0,0.5414105653762817,0.15441176470588236,1,1.0
+1,Who is Sobe (Sister Of Saint Anne)'s grandchild?,inference,2,10,2,1.0,0.5555851459503174,0.3125,1,1.0
+2,Where does the director of film Man At Bath work at?,compositional,2,10,2,0.5,0.45916420221328735,0.13333333333333333,1,1.0
+3,Do both Beauty And The Bad Man and Wild Child (Film) films have the directors from the same country?,bridge_comparison,4,10,4,0.16666666666666666,0.24552525579929352,0.8333333333333334,1,1.0
+4,"What is the date of birth of William Paulet, 3Rd Marquess Of Winchester's father?",compositional,2,10,2,1.0,0.836815595626831,0.41666666666666663,1,1.0
+5,"Who is Edward Watson, Viscount Sondes's paternal grandfather?",inference,2,10,2,1.0,0.6578046083450317,0.10714285714285714,1,1.0
+6,"What is the date of death of Humphrey De Bohun, 7Th Earl Of Hereford's father?",compositional,2,10,2,1.0,0.6408731937408447,0.5625,1,1.0
+7,Who is Helmichis's father-in-law?,inference,2,10,2,1.0,0.5682485103607178,0.2916666666666667,1,1.0
+8,Where did Helena Carroll's father study?,compositional,2,10,2,1.0,0.5566059350967407,0.15441176470588236,1,1.0
+9,Where does the director of film Wine Of Morning work at?,compositional,2,10,2,0.0,0.2570803761482239,0.6666666666666666,1,1.0
+10,"Which film has the director who was born earlier, The Secret Invasion or The House Of The Seven Hawk",bridge_comparison,4,10,4,0.16666666666666666,0.2532668709754944,0.4393939393939394,1,1.0
+11,"Who is the paternal grandmother of Marie Of Brabant, Queen Of France?",inference,2,10,2,1.0,0.5995930433273315,0.35,1,1.0
+12,"Who is Renaud Ii, Count Of Soissons's uncle?",inference,2,10,2,1.0,0.7098368406295776,0.15476190476190477,1,1.0
+13,When did William Le Poer Trench's father die?,compositional,2,10,2,1.0,0.6393793821334839,0.15555555555555556,1,1.0
+14,Which country the director of film Renegade Force is from?,compositional,2,10,2,0.0,0.18564599752426147,0.2717391304347826,1,1.0
+15,Who is the spouse of the director of film Emergency Wedding?,compositional,2,10,2,0.0,0.26402249932289124,0.175,2,1.5
+16,"Which film came out earlier, Indradhanura Chhai or The Death Of Black King?",comparison,2,10,2,0.0,0.13989859819412231,0.3214285714285714,1,1.0
+17,Do both films The Reincarnation Of Golden Lotus and I'Ll Get By (Film) have the directors from the s,bridge_comparison,4,10,4,0.16666666666666666,0.19211196899414062,0.5416666666666666,1,1.0
+18,"Are both villages, Rhosgoch and Qaleh-Ye Sahar, located in the same country?",comparison,2,10,2,0.0,0.17415320873260498,0.3125,1,1.0
+19,Where was the director of film Kanneshwara Rama born?,compositional,2,10,2,0.0,0.3683624863624573,0.25,1,1.0
+20,Where was the place of death of Randi Monsen's father?,compositional,2,10,2,1.0,0.5079631805419922,0.18055555555555555,1,1.0
+21,Where did the performer of song I'Ll Say It graduate from?,compositional,2,10,2,1.0,0.40970534086227417,0.19166666666666665,1,1.0
+22,"Which film has the director who was born first, Hell Up In Harlem or The Soviet Story?",bridge_comparison,4,10,4,0.16666666666666666,0.24979592859745026,0.20833333333333334,1,1.0
+23,"Who was born first, Cipriano Castro or Damir Nikšić?",comparison,2,10,2,0.0,0.08150704205036163,0.5,1,1.0
+24,"Which film has the director who died first, The Year Of The Rabbit or Monster On The Campus?",bridge_comparison,4,10,4,0.08333333333333333,0.2219308614730835,0.369047619047619,1,1.0
+25,"Who is younger, Guy Arvely Dolsin or Altuğ Çelikbilek?",comparison,2,10,2,0.0,0.13014766573905945,0.35,1,1.0
+26,"Which song came out first, Joel The Lump Of Coal or Jugband Blues?",comparison,2,10,2,0.5,0.24225448071956635,0.20833333333333331,1,1.0
+27,Are both Open Mobile and Primestar located in the same country?,comparison,2,10,2,0.0,0.1744232475757599,0.28846153846153844,1,1.0
+28,Who is the paternal grandfather of Baldwin I Rátót?,inference,2,10,2,1.0,0.656057596206665,0.2121212121212121,1,1.0
+29,What is the place of birth of Ratna Malla's father?,compositional,2,10,2,1.0,0.6918452382087708,0.10416666666666666,1,1.0
+30,"Who is Archibald Acheson, 4Th Earl Of Gosford's paternal grandfather?",inference,2,10,2,1.0,0.7906017303466797,0.15476190476190477,1,1.0
+31,Who is the paternal grandfather of Mark Getty?,inference,2,10,2,1.0,0.5195198655128479,0.3055555555555556,1,1.0
+32,Where did the performer of song Fantasy (George Michael Song) die?,compositional,2,10,2,1.0,0.48275598883628845,0.14423076923076922,1,1.0
+33,Do director of film Betrayal (1932 Film) and director of film The Godsend (Film) share the same nati,bridge_comparison,4,10,4,0.16666666666666666,0.28129276633262634,0.4458333333333333,1,1.0
+34,"Which film whose director was born first, The Abduction Club or Wooden Crosses?",bridge_comparison,4,10,4,0.08333333333333333,0.22564877569675446,0.7083333333333333,1,1.0
+35,"Which film came out earlier, Above Rubies or The Magic Aster?",comparison,2,10,2,0.0,0.2497633844614029,0.6666666666666666,1,1.0
+36,"Which film has the director who is older than the other, Blue Blood And Red or The Longshot? ",bridge_comparison,4,10,4,0.16666666666666666,0.2630214989185333,0.275297619047619,1,1.0
+37,What is the place of birth of the director of film Clowning Around?,compositional,2,10,2,0.0,0.2181638479232788,0.1875,1,1.0
+38,"Who was born later, Paul De Scherff or Lyudmyla Olyanovska?",comparison,2,10,2,0.0,0.1291223168373108,0.55,1,1.0
+39,Where was the place of death of Kamures Kadın's husband?,compositional,2,10,2,1.0,0.5137200355529785,0.5555555555555556,1,1.0
+40,What is the place of birth of Bernard (Son Of Charles The Fat)'s father?,compositional,2,10,2,1.0,0.6600776314735413,0.06020066889632107,1,1.0
+41,"Which film has the director who died first, Tex And The Lord Of The Deep or Henry Goes Arizona?",bridge_comparison,4,10,4,0.25,0.2704126238822937,0.244047619047619,1,1.0
+42,Which country the performer of song I Believe In Your Sweet Love is from?,compositional,2,10,2,1.0,0.509803295135498,0.11274509803921567,1,1.0
+43,"Which film whose producer was born first, All-American Co-Ed or Lagu Kenangan?",bridge_comparison,4,10,4,0.3333333333333333,0.2509494721889496,0.5,1,1.0
+44,What is the place of birth of the director of film A Chrysanthemum Bursts In Cincoesquinas?,compositional,2,10,2,1.0,0.7178168892860413,0.29166666666666663,1,1.0
+45,Who is the mother-in-law of Louise Of Mecklenburg-Güstrow?,inference,2,10,2,1.0,0.6749873757362366,0.5,1,1.0
+46,Where was the place of death of Agnes Of Hohenstaufen's husband?,compositional,2,10,2,1.0,0.5585029125213623,0.75,1,1.0
+47,Who is Marcus Annius Libo's aunt?,inference,2,10,2,1.0,0.7269328236579895,0.09722222222222221,1,1.0
+48,"Which film was released more recently, Bajo Otro Sol or Riding The California Trail?",comparison,2,10,2,0.0,0.15131263434886932,0.29166666666666663,1,1.0
+49,Who is the mother of the director of film Dalida (2017 Film)?,compositional,2,10,2,0.0,0.32050612568855286,0.5,1,1.0
+50,Who is the spouse of the director of film Streets Of Blood?,compositional,2,10,2,0.0,0.1895938515663147,0.41666666666666663,1,1.0
+51,When is Henrietta Maria Of Brandenburg-Schwedt's father's birthday?,compositional,2,10,2,0.5,0.59745192527771,0.6666666666666666,1,1.0
+52,"Where was the place of death of Sancha Of Castile, Queen Of Navarre's mother?",compositional,2,10,2,1.0,0.6651479005813599,0.18333333333333335,1,1.0
+53,"Which film was released more recently, Dance With A Stranger or Miley Naa Miley Hum?",comparison,2,10,2,0.0,0.1015247032046318,0.2,1,1.0
+54,"Which film has the director who is older, Space Probe Taurus or Tom Mix In Arabia?",bridge_comparison,4,10,4,0.0,0.24461083114147186,0.6875,1,1.0
+55,"Which film has the director died later, Seven In The Sun or Daughter Of The Jungle?",bridge_comparison,4,10,4,0.08333333333333333,0.2535721957683563,0.7083333333333333,1,1.0
+56,"Which film was released first, Vacations In Majorca or Dr. Socrates?",comparison,2,10,2,0.0,0.27579575777053833,1.0,1,1.0
+57,"Which film has the director born later, Woman In The Moon or Changeland?",bridge_comparison,4,10,4,0.25,0.20866750180721283,0.3,1,1.0
+58,"Who is younger, Peter Rosegger or Ruel Redinger?",comparison,2,10,2,0.0,0.17181649804115295,0.25,1,1.0
+59,Who is Pyotr Karatygin's sibling-in-law?,inference,2,10,2,1.0,0.7280746698379517,0.14285714285714285,1,1.0
+60,Who is the spouse of the performer of song This Time (Waylon Jennings Song)?,compositional,2,10,2,1.0,0.3830394744873047,0.19047619047619047,1,1.0
+61,Are Twin Cairns Island and Nova Zembla Island located in the same country?,comparison,2,10,2,1.0,0.5486224293708801,0.29166666666666663,1,1.0
+62,"Who died first, Erich Haenisch or William Pooley?",comparison,2,10,2,0.0,0.025654835626482964,0.20833333333333331,1,1.0
+63,What nationality is the performer of song You Can?,compositional,2,10,2,1.0,0.359807550907135,0.20833333333333331,1,1.0
+64,Do Nick Varner and Carl Duser share the same nationality?,comparison,2,10,2,1.0,0.33185726404190063,0.41666666666666663,1,1.0
+65,"Which film has the director who died earlier, Melody Of The World or Ladies Love Danger?",bridge_comparison,4,10,4,0.0,0.22568319737911224,0.494047619047619,1,1.0
+66,Where was the place of death of the composer of film Miracle Of Marcelino?,compositional,2,10,2,0.0,0.37875837087631226,0.12777777777777777,1,1.0
+67,Who is the mother of the director of film Atomised (Film)?,compositional,2,10,2,0.5,0.33884039521217346,0.15476190476190477,1,1.0
+68,"Which film has the director who died later, The Great Man'S Lady or La Belle Américaine?",bridge_comparison,4,10,4,0.0,0.24232833087444305,0.3416666666666667,1,1.0
+69,What is the place of birth of the director of film Sweepstakes (Film)?,compositional,2,10,2,0.0,0.18684592843055725,0.29166666666666663,1,1.0
+70,Where was the place of death of Shahnawaz Bhutto's mother?,compositional,2,10,2,1.0,0.5839579105377197,0.054093567251461985,1,1.0
+71,Where was the performer of song Égérie (Song) born?,compositional,2,10,2,1.0,0.4203098714351654,0.29166666666666663,1,1.0
+72,Who is the father-in-law of Duke William Of Mecklenburg-Schwerin?,inference,2,10,2,1.0,0.6448962688446045,1.0,1,1.0
+73,Are Gut (Crișul Alb) and Gepiș both located in the same country?,comparison,2,10,2,1.0,0.5175520777702332,0.3333333333333333,1,1.0
+74,Where was the place of death of Anne Devereux's husband?,compositional,2,10,2,0.5,0.5028449892997742,0.175,1,1.0
+75,"Who is Sir William Gore, 3Rd Baronet's paternal grandfather?",inference,2,10,2,1.0,0.8449400067329407,0.13392857142857142,1,1.0
+76,Which country Nizar Al-Mustafa's father is from?,compositional,2,10,2,0.5,0.40126293897628784,0.3,1,1.0
+77,Where was the wife of Lou Breslow born?,compositional,2,10,2,1.0,0.43904104828834534,0.625,1,1.0
+78,Who is the spouse of the director of film Ann Carver'S Profession?,compositional,2,10,2,0.0,0.28438740968704224,0.15000000000000002,2,1.5
+79,"Which film came out earlier, The Drover'S Sweetheart or Pigsty (Film)?",comparison,2,10,2,0.0,0.189896821975708,0.6,1,1.0
+80,What is the place of birth of the director of film Bhagirathi (Film)?,compositional,2,10,2,1.0,0.5034792423248291,0.22916666666666666,1,1.0
+81,"Which film came out earlier, Closely Watched Trains or Det Sande Ansigt?",comparison,2,10,2,0.0,0.26039522886276245,0.25,1,1.0
+82,"Which film has the director who died earlier, Il Gaucho or Bomgay?",bridge_comparison,4,10,4,0.25,0.3108415901660919,0.35416666666666663,2,1.25
+83,Where was the place of death of Maria (Wife Of Boris I Of Bulgaria)'s husband?,compositional,2,10,2,0.5,0.4720287322998047,0.17045454545454547,1,1.0
+84,"Which film came out first, The Pyrammmid or Revolt Of The Praetorians?",comparison,2,10,2,0.0,0.28874075412750244,0.41666666666666663,1,1.0
+85,Are both directors of films La Morte Vivante and Stranger On Horseback from the same country?,bridge_comparison,4,10,4,0.3333333333333333,0.3118743896484375,0.369047619047619,1,1.0
+86,What is the cause of death of Constantia Eriksdotter's father?,compositional,2,10,2,1.0,0.42863720655441284,0.3214285714285714,1,1.0
+87,What nationality is the director of film Postmortem (1998 Film)?,compositional,2,10,2,0.0,0.3011072278022766,0.3055555555555556,1,1.0
+88,Which country Keōpūolani's husband is from?,compositional,2,10,2,1.0,0.6434630155563354,0.6,1,1.0
+89,"Which film came out earlier, X-Paroni or Mi Novia Está De Madre?",comparison,2,10,2,0.0,0.125853031873703,0.75,1,1.0
+90,"Which film was released earlier, August Underground'S Penance or Vasantha Raagam?",comparison,2,10,2,0.0,0.2460920214653015,0.5,1,1.0
+91,Who is the father-in-law of Hong Ra-Hee?,inference,2,10,2,1.0,0.7357696294784546,0.3214285714285714,1,1.0
+92,Who is Isabella Of Bourbon's paternal grandfather?,inference,2,10,2,1.0,0.6316266059875488,0.28846153846153844,1,1.0
+93,What is the date of death of Duleep Singh's father?,compositional,2,10,2,1.0,0.6662185192108154,0.08391608391608392,1,1.0
+94,What is the place of birth of the director of film Gunsmoke (Film)?,compositional,2,10,2,0.0,0.24910593032836914,0.2,2,1.5
+95,"Who is the spouse of the performer of song Et Moi, Et Moi, Et Moi?",compositional,2,10,2,1.0,0.6489045023918152,0.3,1,1.0
+96,"Who lived longer, Charles Wheatstone or Jean-Claude Lauzon?",comparison,2,10,4,0.0,-0.001690419390797615,0.3214285714285714,1,1.0
+97,Where was the place of death of Thomas E. Noell's father?,compositional,2,10,2,1.0,0.8300983905792236,0.10101010101010101,1,1.0
+98,"Which film has the director died first, Our Agent Tiger or London Melody?",bridge_comparison,4,10,4,0.08333333333333333,0.19536353647708893,0.3560606060606061,1,1.0
+99,Who is the paternal grandfather of Diego Fernández De Oviedo?,inference,2,10,2,1.0,0.847759485244751,0.25,1,1.0
+100,Who is the child of the director of film The Trouble With Cali?,compositional,2,10,2,0.0,0.28159067034721375,0.25,1,1.0
+101,Are Ding Yaping and Johann Christian Gustav Lucae of the same nationality?,comparison,2,10,2,0.0,-0.014684546738862991,0.6666666666666666,1,1.0
+102,"Which country Dorothea Of Denmark, Duchess Of Mecklenburg's father is from?",compositional,2,10,2,0.5,0.4894375205039978,0.18333333333333335,1,1.0
+103,What is the cause of death of Heonjong Of Goryeo's father?,compositional,2,10,2,1.0,0.7275367975234985,0.13333333333333333,1,1.0
+104,Where did Mary Of Woodstock's mother die?,compositional,2,10,2,0.5,0.4039224684238434,0.19642857142857142,1,1.0
+105,Which award the director of film Tiramisu (2002 Film) earned?,compositional,2,10,2,1.0,0.43022027611732483,0.35,1,1.0
+106,What is the date of death of the director of film Nallavan Vazhvan?,compositional,2,10,2,1.0,0.5476912260055542,0.14545454545454545,1,1.0
+107,"Who died first, Frederick Cleveland Morgan or Nathaniel Mclenaghan?",comparison,2,10,2,0.0,0.2553822100162506,0.5714285714285714,1,1.0
+108,Where did the director of film Balls Out (2014 Film) graduate from?,compositional,2,10,2,0.0,0.1672370582818985,0.26666666666666666,1,1.0
+109,"Which film whose director is younger, Cuchillos De Fuego or A Woman Has Killed?",bridge_comparison,4,10,4,0.25,0.3394167721271515,0.2583333333333333,1,1.0
+110,"Which film was released earlier, Moment Of Danger or The Ballad Of Josie?",comparison,2,10,2,0.0,0.26718229055404663,0.25,1,1.0
+111,"Which magazine was established first, Rock Street Journal or De As?",comparison,2,10,2,0.0,0.1803227663040161,0.18055555555555555,1,1.0
+112,"Which film has the director who died first, The Piper'S Price or The Blonde From Singapore?",bridge_comparison,4,10,4,0.0,0.23564700782299042,0.53125,2,1.25
+113,Are H. H. Hunnewell and Bob Flanigan (Singer) of the same nationality?,comparison,2,10,2,0.0,-0.03353450447320938,0.16666666666666666,1,1.0
+114,"When was Antoine Philippe, Duke Of Montpensier's mother born?",compositional,2,10,2,1.0,0.7428771257400513,0.25,1,1.0
+115,"Which film has the director who died later, True To The Navy or No Trees In The Street?",bridge_comparison,4,10,4,0.0,0.16961435973644257,0.8333333333333333,1,1.0
+116,What is the place of birth of the director of film Ninamaninja Kalpadukal?,compositional,2,10,2,0.0,0.2826208174228668,0.3125,1,1.0
+117,"Which film came out earlier, Alkohol or Night Of Dark Shadows?",comparison,2,10,2,0.0,0.20489680767059326,0.16666666666666666,1,1.0
+118,"Which film whose director is younger, Many Tanks Mr. Atkins or Do Musafir?",bridge_comparison,4,10,4,0.08333333333333333,0.21323764324188232,0.5833333333333333,1,1.0
+119,Are Revolt In The Big House and The Fugitive (1914 Film) from the same country?,comparison,2,10,2,0.0,0.2179867923259735,0.625,1,1.0
+120,Where was the composer of film Consenting Adults (1992 Film) born?,compositional,2,10,2,0.0,0.08439283818006516,0.19642857142857142,1,1.0
+121,"Which film has the director who died earlier, Tiger In The Smoke or Contragolpe?",bridge_comparison,4,10,4,0.16666666666666666,0.23622727394104004,0.625,1,1.0
+122,Where was the place of death of the director of film Jail Yatra?,compositional,2,10,2,0.0,0.2724544405937195,0.5,1,1.0
+123,"Which film came out first, F The Prom or The Comedians Of Comedy?",comparison,2,10,2,0.0,0.27053624391555786,0.41666666666666663,1,1.0
+124,"Which film has the director who was born first, Tombstone Rashomon or Waiting For The Clouds?",bridge_comparison,4,10,4,0.0,0.18541257083415985,0.4875,1,1.0
+125,"Which film has the director who was born earlier, Dhuen Ki Lakeer or Bomma Borusa?",bridge_comparison,4,10,4,0.25,0.36916032433509827,0.20416666666666666,1,1.0
+126,"Which film has the director who was born first, Perdón, Viejita or Smokey And The Bandit?",bridge_comparison,4,10,4,0.3333333333333333,0.32331326603889465,0.2276785714285714,1,1.0
+127,Where did the director of film American Gothic (2007 Film) graduate from?,compositional,2,10,2,0.0,0.2942616939544678,0.25,1,1.0
+128,Was Dudley Russell or Juan René Serrano born first?,comparison,2,10,2,0.0,-0.032217834144830704,0.55,1,1.0
+129,"Who was born first, Vytautas Straižys or Mirjam Polkunen?",comparison,2,10,2,0.0,0.15038271248340607,0.25,1,1.0
+130,Where did Grand Duchess Elena Vladimirovna Of Russia's father die?,compositional,2,10,2,1.0,0.5942532420158386,0.2121212121212121,1,1.0
+131,Where was the director of film The Dinner (2013 Film) born?,compositional,2,10,2,0.0,0.17334121465682983,0.25,1,1.0
+132,"Which magazine was established first, Women'S Suffrage Journal or Mostar (Magazine)?",comparison,2,10,2,0.0,0.19103506207466125,0.25,1,1.0
+133,What is the place of birth of Carrie Watson Fleming's husband?,compositional,2,10,2,1.0,0.6836321353912354,0.5384615384615384,1,1.0
+134,"Which film has the director who died earlier, Mayor Muthanna or The Market Of Souls?",bridge_comparison,4,10,4,0.16666666666666666,0.2585819959640503,0.3416666666666666,2,1.25
+135,"Do both films, The Glass Castle (1950 Film) and The Ferret (Film), have the directors who are from t",bridge_comparison,4,10,4,0.16666666666666666,0.2962644696235657,0.6458333333333334,1,1.0
+136,Where was the father of Muhammad Al-Nasir born?,compositional,2,10,2,1.0,0.7238135933876038,0.23809523809523808,1,1.0
+137,Where was the place of death of Enheduanna's father?,compositional,2,10,2,1.0,0.40061187744140625,0.10989010989010989,1,1.0
+138,"Which film whose director was born first, Solemn Promise or Tarzan The Magnificent?",bridge_comparison,4,10,4,0.16666666666666666,0.23019766807556152,0.29166666666666663,1,1.0
+139,"Which film has the director who was born later, The Man Is Armed or Wolf Warrior?",bridge_comparison,4,10,4,0.16666666666666666,0.2580240070819855,0.6458333333333333,1,1.0
+140,Who is the paternal grandfather of Trịnh Doanh?,inference,2,10,2,1.0,0.8182327747344971,0.16666666666666666,1,1.0
+141,Where was the director of film Hellcats Of The Navy born?,compositional,2,10,2,0.0,0.08912507444620132,0.18333333333333335,2,1.5
+142,Where was the performer of song Feelin' Myself (Nipsey Hussle Song) born?,compositional,2,10,2,1.0,0.4037421643733978,0.19642857142857142,1,1.0
+143,"Which film whose director is younger, Winter Sleepers or Poveri Milionari?",bridge_comparison,4,10,4,0.0,0.2078186273574829,0.4375,2,1.25
+144,Who is the paternal grandfather of Bruno Ii Von Berg?,inference,2,10,2,1.0,0.52046138048172,0.18055555555555555,1,1.0
+145,Are The Other Half (2016 Film) and Spy Kids 2: The Island Of Lost Dreams from the same country?,comparison,2,10,2,0.0,0.29766571521759033,0.29166666666666663,1,1.0
+146,Where was the director of film 00 Schneider – Jagd Auf Nihil Baxter born?,compositional,2,10,2,1.0,0.48386847972869873,0.26666666666666666,1,1.0
+147,"Which film came out first, Una Prostituta Al Servizio Del Pubblico E In Regola Con Le Leggi Dello St",comparison,2,10,2,0.0,0.18000411987304688,0.375,1,1.0
+148,"Are the movies The Hatton Garden Job and Carry On Cleo, from the same country?",comparison,2,10,2,0.0,0.1146896630525589,0.20833333333333331,1,1.0
+149,Who is the paternal grandfather of Dibyasambandh?,inference,2,10,2,1.0,0.5266133546829224,0.225,1,1.0
+150,"Who is Charles Willoughby, 10Th Baron Willoughby Of Parham's paternal grandmother?",inference,2,10,2,1.0,0.7942672967910767,0.08846153846153847,1,1.0
+151,"Where does the director of film L'Arbre, Le Maire Et La Médiathèque work at?",compositional,2,10,2,0.0,0.27400195598602295,0.23809523809523808,1,1.0
+152,Where was the director of film Eisenstein In Guanajuato born?,compositional,2,10,2,0.5,0.3891766667366028,0.41666666666666663,1,1.0
+153,What is the place of birth of Sextus Barbour's father?,compositional,2,10,2,1.0,0.6358196139335632,0.29545454545454547,1,1.0
+154,What is the place of birth of the performer of song Ruleta (Inna Song)?,compositional,2,10,2,1.0,0.5270870923995972,0.07083333333333333,1,1.0
+155,Who is the father of the director of film A No-Hit No-Run Summer?,compositional,2,10,2,1.0,0.4246189594268799,0.175,1,1.0
+156,"Who is Henri Ii, Duke Of Nemours's paternal grandfather?",inference,2,10,2,1.0,0.7263959646224976,0.12698412698412698,1,1.0
+157,Who is Gisela Of Hungary's father-in-law?,inference,2,10,2,0.5,0.4639708399772644,0.2727272727272727,1,1.0
+158,Who is the paternal grandmother of King Kang Of Zhou?,inference,2,10,2,1.0,0.7409869432449341,0.1388888888888889,1,1.0
+159,"What is the date of death of Maria Isabel De Alcântara, Countess Of Iguaçu's mother?",compositional,2,10,2,1.0,0.6008906364440918,0.175,1,1.0
+160,Who is the spouse of the director of film Rodney Steps In?,compositional,2,10,2,0.0,0.2104560136795044,0.25,1,1.0
+161,"When did Frances Vane, Marchioness Of Londonderry's father die?",compositional,2,10,2,1.0,0.6087647676467896,0.26666666666666666,1,1.0
+162,"Which film has the director who is older than the other, Season Of Strangers or The Yellow Teddy Bea",bridge_comparison,4,10,4,0.08333333333333333,0.17591607570648193,0.6607142857142857,1,1.0
+163,Were Jake Eisenhart and Michael T. Ullman of the same nationality?,comparison,2,10,2,0.0,-0.011223854497075081,0.2916666666666667,1,1.0
+164,"Who was born first, Antoine Casavant or Abdul Ali Lalu?",comparison,2,10,2,0.0,-0.060927145183086395,0.17045454545454547,1,1.0
+165,Where did Rameshwari Nehru's husband graduate from?,compositional,2,10,2,1.0,0.6052145957946777,0.10416666666666666,1,1.0
+166,"Who is the paternal grandfather of Sir John Hamilton-Dalrymple, 5Th Baronet?",inference,2,10,2,1.0,0.7154247760772705,0.10795454545454546,1,1.0
+167,"Which film has the director who was born earlier, Khud-Daar or Murderer In The Fog?",bridge_comparison,4,10,4,0.25,0.32856523990631104,0.25,1,1.0
+168,Who is the spouse of the director of film Soldier (1998 American Film)?,compositional,2,10,2,0.5,0.343173623085022,0.15555555555555556,1,1.0
+169,"Where did Catherine Of Taranto, Countess Of Copertino's mother die?",compositional,2,10,2,0.5,0.4979909062385559,0.6666666666666666,1,1.0
+170,Which award the director of film Lady Magdalene'S got?,compositional,2,10,2,0.0,0.21410086750984192,0.35,1,1.0
+171,What nationality is Princess Charlotte Of Saxe-Meiningen's husband?,compositional,2,10,2,0.0,0.5267553329467773,0.6666666666666666,1,1.0
+172,"Which film has the director who was born first, The Longshots or Station For Two?",bridge_comparison,4,10,4,0.16666666666666666,0.24340231716632843,0.5,1,1.0
+173,What is the place of birth of Aleksey Greig's father?,compositional,2,10,2,1.0,0.7252048850059509,0.27380952380952384,1,1.0
+174,When did Thomas Of Galloway (Bastard)'s father die?,compositional,2,10,2,1.0,0.6666198968887329,0.19999999999999998,1,1.0
+175,"When did Robert Bertie, 3Rd Earl Of Lindsey's father die?",compositional,2,10,2,1.0,0.7836340665817261,0.17045454545454547,1,1.0
+176,"Which film has the director born later, The Wind'S Fierce or Special Delivery (1927 Film)?",bridge_comparison,4,10,4,0.08333333333333333,0.17790256440639496,0.45416666666666666,1,1.0
+177,Why did the director of film Port Of Seven Seas die?,compositional,2,10,2,1.0,0.46934133768081665,0.19047619047619047,1,1.0
+178,What is the place of birth of Abdulaziz Nasser Al Shamsi's wife?,compositional,2,10,2,1.0,0.6986964344978333,0.26666666666666666,1,1.0
+179,What is the place of birth of Frank Wartenberg's wife?,compositional,2,10,2,1.0,0.6697916984558105,0.3333333333333333,1,1.0
+180,Where was the director of film Edges Of The Lord born?,compositional,2,10,2,0.0,0.3233174979686737,0.75,1,1.0
+181,Where was the father of Teobaldo Ii Ordelaffi born?,compositional,2,10,2,1.0,0.8417699337005615,0.15476190476190477,1,1.0
+182,Where was the husband of Maude Smith born?,compositional,2,10,2,0.0,0.24524769186973572,0.1388888888888889,1,1.0
+183,"Which film was released earlier, Forbidden Daughters or The Third Kiss?",comparison,2,10,2,0.0,0.26293712854385376,0.5,1,1.0
+184,Does Leslie Pietrzyk have the same nationality as Marianne Wiggins?,comparison,2,10,2,0.0,0.20319432020187378,0.2,1,1.0
+185,"Who was born first, Bogdan Țăruș or Robert Wulnikowski?",comparison,2,10,2,0.0,0.22206240892410278,0.6,1,1.0
+186,"Which film has the director who died first, Folgore Division or Sandflow?",bridge_comparison,4,10,4,0.08333333333333333,0.2286759614944458,0.3416666666666666,1,1.0
+187,"Which film has the director born later, From Corleone To Brooklyn or Durango Valley Raiders?",bridge_comparison,4,10,4,0.16666666666666666,0.2729235887527466,0.3,1,1.0
+188,Are both Howard Lake (British Columbia) and North Buck Lake (Alberta) located in the same country?,comparison,2,10,2,1.0,0.5205072164535522,0.75,1,1.0
+189,Where was the place of death of the composer of song Gretchen Am Spinnrade?,compositional,2,10,2,1.0,0.49349725246429443,0.1607142857142857,1,1.0
+190,"Who was born later, Hugh Evelyn Wortham or Johnny Ekström?",comparison,2,10,2,0.0,-0.09170088917016983,0.125,1,1.0
+191,"Are both mountains, Yana Urqu (Q'Umirqucha) and Puka Rumi, located in the same country?",comparison,2,10,2,1.0,0.5713515877723694,0.3333333333333333,1,1.0
+192,What nationality is Elizabeth Of Rhuddlan's father?,compositional,2,10,2,0.0,0.37434035539627075,0.265625,1,1.0
+193,"What is the cause of death of director of film I Will, I Will... For Now?",compositional,2,10,2,0.0,0.20789586007595062,0.2222222222222222,1,1.0
+194,"Who is Maurice De Berkeley, 4Th Baron Berkeley's maternal grandfather?",inference,2,10,2,1.0,0.6759486198425293,0.35,1,1.0
+195,"Who died first, Albertus Seba or Ali Dinar?",comparison,2,10,2,0.0,0.041176050901412964,0.25,1,1.0
+196,"Who is the maternal grandfather of Marie Louise, Duchess Of Parma?",inference,2,10,2,1.0,0.7315254807472229,0.27941176470588236,1,1.0
+197,"Which film was released earlier, Prince Of Arcadia or Italia-Germania 4-3?",comparison,2,10,2,0.0,0.23852983117103577,0.375,1,1.0
+198,Where was the director of film Love At First Sight (1985 Film) born?,compositional,2,10,2,1.0,0.444116473197937,0.5416666666666666,1,1.0
+199,Where did the director of film Nanon (1938 Film) die?,compositional,2,10,2,0.0,0.2894155979156494,0.35,1,1.0

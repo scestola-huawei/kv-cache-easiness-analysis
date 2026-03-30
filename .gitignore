@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+# Raw full dataset splits (too large)
+2wikimultihopqa/train.jsonl
+2wikimultihopqa/dev.jsonl
+2wikimultihopqa/test.jsonl
+2wikimultihopqa/data/
+
+# Raw downloaded archives
+data/
+
+# Uncompressed large enriched JSONLs (use .gz versions)
+multihoprag/multihoprag_enriched.jsonl
+multihoprag-hard/multihoprag-hard_enriched.jsonl
+2wikimultihopqa/2wikimqa_longbench_enriched.jsonl

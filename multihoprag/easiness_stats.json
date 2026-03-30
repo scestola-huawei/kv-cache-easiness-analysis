@@ -1,0 +1,200 @@
+{
+  "k=5": {
+    "fusionrag": {
+      "GTKR": {
+        "mean": 0.25700280112044815,
+        "median": 0.0,
+        "std": 0.35832109156549496,
+        "n": 476
+      },
+      "GTKR_random_baseline": 0.014844,
+      "GTKR_elevation": 17.3,
+      "GSSC": {
+        "mean": 0.4484739899635315,
+        "median": 0.4683557450771332,
+        "std": 0.1609506458044052,
+        "n": 177
+      },
+      "GSSC_random_baseline": 0.1257,
+      "GSSC_elevation": 0.3692,
+      "CTKO": {
+        "mean": 0.01586794987957779,
+        "median": 0.0,
+        "std": 0.036720217219143314,
+        "n": 1892
+      },
+      "ATKR": {
+        "mean": 0.07553735024665256,
+        "median": 0.0,
+        "std": 0.22041635054020328,
+        "n": 1892
+      },
+      "ATKR_random_baseline": 0.023632,
+      "ATKR_elevation": 3.2,
+      "ATKR_normalized": 0.0532,
+      "FusionRAG_Easiness_Score": 0.2458
+    },
+    "lmcache": {
+      "reuse_factor": {
+        "total_unique_chunks": 570,
+        "chunks_reused": 446,
+        "reuse_rate": 0.7824561403508772,
+        "max_reuse": 48,
+        "mean_reuse": 3.319298245614035,
+        "distribution": {
+          "1": 124,
+          "2": 134,
+          "3": 115,
+          "4": 95,
+          "5": 43,
+          "6": 15,
+          "7": 20,
+          "8": 5,
+          "9": 5,
+          "10": 2,
+          "11": 3,
+          "12": 2,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "17": 1,
+          "29": 1,
+          "32": 1,
+          "48": 1
+        },
+        "golden_chunks_total": 180,
+        "golden_chunks_reused": 164,
+        "golden_reuse_rate": 0.9111,
+        "golden_max_reuse": 48
+      },
+      "context_stability": {
+        "mean": 0.5964953634724495,
+        "median": 0.5999399423599243,
+        "std": 0.09244677212476166,
+        "n": 1322
+      },
+      "context_dissimilarity": 0.4035,
+      "exposure_rate": 0.3676,
+      "LMCache_Easiness_Score": 0.6324,
+      "positional_consistency": {
+        "mean_variance": 6.28946336170463,
+        "n": 446
+      }
+    },
+    "shared": {
+      "information_concentration": {
+        "mean": 1.0,
+        "median": 1.0,
+        "std": 0.0,
+        "n": 476
+      },
+      "type_distribution": {
+        "comparison_query": 64,
+        "inference_query": 78,
+        "temporal_query": 35
+      },
+      "n_samples": 177,
+      "n_corpus": 570,
+      "mean_golden_per_question": 2.69
+    }
+  },
+  "k=10": {
+    "fusionrag": {
+      "GTKR": {
+        "mean": 0.4313725490196078,
+        "median": 0.5,
+        "std": 0.3992358274183771,
+        "n": 476
+      },
+      "GTKR_random_baseline": 0.029688,
+      "GTKR_elevation": 14.5,
+      "GSSC": {
+        "mean": 0.4484739899635315,
+        "median": 0.4683557450771332,
+        "std": 0.1609506458044052,
+        "n": 177
+      },
+      "GSSC_random_baseline": 0.1257,
+      "GSSC_elevation": 0.3692,
+      "CTKO": {
+        "mean": 0.021373676737858824,
+        "median": 0.0,
+        "std": 0.038433456084506205,
+        "n": 1892
+      },
+      "ATKR": {
+        "mean": 0.12949260042283298,
+        "median": 0.0,
+        "std": 0.2848963866799174,
+        "n": 1892
+      },
+      "ATKR_random_baseline": 0.047263,
+      "ATKR_elevation": 2.7,
+      "ATKR_normalized": 0.0863,
+      "FusionRAG_Easiness_Score": 0.414
+    },
+    "lmcache": {
+      "reuse_factor": {
+        "total_unique_chunks": 570,
+        "chunks_reused": 446,
+        "reuse_rate": 0.7824561403508772,
+        "max_reuse": 48,
+        "mean_reuse": 3.319298245614035,
+        "distribution": {
+          "1": 124,
+          "2": 134,
+          "3": 115,
+          "4": 95,
+          "5": 43,
+          "6": 15,
+          "7": 20,
+          "8": 5,
+          "9": 5,
+          "10": 2,
+          "11": 3,
+          "12": 2,
+          "13": 1,
+          "14": 1,
+          "15": 1,
+          "17": 1,
+          "29": 1,
+          "32": 1,
+          "48": 1
+        },
+        "golden_chunks_total": 180,
+        "golden_chunks_reused": 164,
+        "golden_reuse_rate": 0.9111,
+        "golden_max_reuse": 48
+      },
+      "context_stability": {
+        "mean": 0.5964953634724495,
+        "median": 0.5999399423599243,
+        "std": 0.09244677212476166,
+        "n": 1322
+      },
+      "context_dissimilarity": 0.4035,
+      "exposure_rate": 0.3676,
+      "LMCache_Easiness_Score": 0.6324,
+      "positional_consistency": {
+        "mean_variance": 6.28946336170463,
+        "n": 446
+      }
+    },
+    "shared": {
+      "information_concentration": {
+        "mean": 1.0,
+        "median": 1.0,
+        "std": 0.0,
+        "n": 476
+      },
+      "type_distribution": {
+        "comparison_query": 64,
+        "inference_query": 78,
+        "temporal_query": 35
+      },
+      "n_samples": 177,
+      "n_corpus": 570,
+      "mean_golden_per_question": 2.69
+    }
+  }
+}
